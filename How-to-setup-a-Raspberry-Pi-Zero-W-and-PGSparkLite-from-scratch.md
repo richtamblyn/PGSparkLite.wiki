@@ -67,3 +67,9 @@ pip3 install -r requirements.txt
 sudo chmod +x pgsparklite.sh
 ./pgsparklite.sh
 ```
+
+## Test the PGSparkLite server
+* Turn on your Positive Grid Spark 40 amp
+* Open a web browser on a networked PC and enter `http://raspberrypi.local:5000` into the address bar
+* The home page should now load
+* Click the 'Connect' button to establish communication to your amp
