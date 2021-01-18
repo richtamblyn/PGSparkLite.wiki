@@ -65,5 +65,5 @@ pip3 install -r requirements.txt
 
 ``` 
 sudo chmod +x pgsparklite.sh
-./pgsparklite.sh &
+./pgsparklite.sh
 ```
