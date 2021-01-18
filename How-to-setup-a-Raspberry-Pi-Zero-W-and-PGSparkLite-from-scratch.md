@@ -71,5 +71,9 @@ sudo chmod +x pgsparklite.sh
 ## Test the PGSparkLite server
 * Turn on your Positive Grid Spark 40 amp
 * Open a web browser on a networked PC and enter `http://raspberrypi.local:5000` into the address bar
-* The home page should now load
+* The PGSparkLite home page should now load
 * Click the 'Connect' button to establish communication to your amp
+
+## Next Steps
+* For a more resilient setup you could look to install Gunicorn to run and manage the service from boot
+* To remove the need to specify the web port, look at installing nGinx to reverse proxy the service to a common port.
