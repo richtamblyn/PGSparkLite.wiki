@@ -29,6 +29,22 @@ sudo apt upgrade -y
 sudo apt install git pi-bluetooth python3-bluez python3-pip -y
 ```
 
+## Configure Bluetooth
+* Execute the following command. This will open the Bluetooth configuration file in the nano text editor;
+
+```
+sudo nano /etc/bluetooth/main.conf
+```
+
+* Page down to the bottom of the file and add the following statement on a new line:
+
+```
+DisablePlugins = pnat
+```
+* Press Enter to add a line to the end of file
+* Press Ctrl+O, then press Enter to save the changes
+* Press Ctrl+X to exit the nano text editor
+
 ## Install PGSparkLite
 * Execute the following commands to download the latest version of PGSparkLite to /home/pi/PGSparkLite;
 
