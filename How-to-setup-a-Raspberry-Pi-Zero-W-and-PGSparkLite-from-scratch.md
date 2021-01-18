@@ -57,15 +57,33 @@ git clone https://github.com/richtamblyn/PGSparkLite.git
 * Install the application dependencies by executing the following commands;
 ```
 cd PGSparkLite
-pip3 install -r requirements.txt
+sudo pip3 install -r requirements.txt
 ```
 
-### Allow PGSparkLite script to run
-* Execute the following commands to enable and start PGSparkLite;
+### Setup the PGSparkLite service
+* Execute the following commands to allow the PGSparkLite startup script to run;
 
 ``` 
 sudo chmod +x pgsparklite.sh
-./pgsparklite.sh
+```
+* Enter the following command, it will open the rc.local startup script in the nano text editor;
+
+```
+sudo nano /etc/rc.local
+```
+
+* Paste the following text into the editor above the exit 0 statement
+
+```
+/home/pi/PGSparkLite/pgsparklite.sh &
+```
+
+* Press Ctrl+O, then press Enter to save the changes
+* Press Ctrl+X to exit the nano text editor
+* Execute the following command to restart the Pi and start the PGSparkLite server;
+
+```
+sudo reboot
 ```
 
 ## Test the PGSparkLite server
