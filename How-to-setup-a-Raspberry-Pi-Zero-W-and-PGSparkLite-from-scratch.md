@@ -2,7 +2,7 @@
 
 * Raspberry Pi Zero W
 * Micro SD card (minimum 4GB)
-* Suitable standalone 5V power supp or PC USB port and micro USB cable
+* Suitable standalone 5V power supply or PC USB port and micro USB cable
 
 # Setup 
 ## Prepare the micro SD card
