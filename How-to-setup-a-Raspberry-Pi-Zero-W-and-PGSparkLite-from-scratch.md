@@ -14,7 +14,7 @@
 
 ## Connect to the Pi
 * If necessary download and install an SSH client application (Putty is a good one, https://putty.org) 
-* SSH to the Pi using the address raspberrypi.local and login using the default credentials (change these ASAP)
+* SSH to the Pi using the address `raspberrypi.local` and login using the default credentials (change these ASAP)
 
 ## Prepare the system files
 ### Update existing packages
@@ -46,7 +46,7 @@ DisablePlugins = pnat
 * Press Ctrl+X to exit the nano text editor
 
 ## Install PGSparkLite
-* Execute the following commands to download the latest version of PGSparkLite to /home/pi/PGSparkLite;
+* Execute the following commands to download the latest version of PGSparkLite to `/home/pi/PGSparkLite`;
 
 ```
 cd ~
