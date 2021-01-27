@@ -45,7 +45,7 @@ pip install -r requirements.txt
 
 ## Install Eventlet (Optional)
 
-There can be a noticeable lag between changes made on the amp and updates to the web interface. This can be reduced by installing [Eventlet](https://eventlet.net) to handle the socket communications. NOTE: Do not install Eventlet if you plan to debug the codebase in the future.
+There can be a noticeable lag between changes made on the amp and updates to the web interface. This can be reduced by installing [Eventlet](https://eventlet.net) to handle the socket communications. **NOTE: Do not install Eventlet if you plan to debug the codebase in the future.**
 
 ```
 pip install eventlet
