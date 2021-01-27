@@ -30,6 +30,13 @@ sudo apt upgrade -y
 sudo apt install git pi-bluetooth python3-bluez python3-pip -y
 ```
 
+### Install Eventlet (optional)
+There can be a noticeable lag between changes made on the amp and updates to the web interface. This can be reduced by installing [Eventlet](https://eventlet.net) to handle the socket communications. **NOTE: Do not install Eventlet if you plan to debug the codebase in the future.**
+
+```
+sudo pip3 install eventlet
+```
+
 ## Configure Bluetooth
 * Execute the following command. This will open the Bluetooth configuration file in the nano text editor;
 
@@ -42,9 +49,9 @@ sudo nano /etc/bluetooth/main.conf
 ```
 DisablePlugins = pnat
 ```
-* Press Enter to add a line to the end of file
-* Press Ctrl+O, then press Enter to save the changes
-* Press Ctrl+X to exit the nano text editor
+* Press `Enter` to add a line to the end of file
+* Press `Ctrl+O`, then press Enter to save the changes
+* Press `Ctrl+X` to exit the nano text editor
 
 ## Install PGSparkLite
 * Execute the following commands to download the latest version of PGSparkLite to `/home/pi/PGSparkLite`;
@@ -78,8 +85,8 @@ sudo nano /etc/rc.local
 /home/pi/PGSparkLite/pgsparklite.sh &
 ```
 
-* Press Ctrl+O, then press Enter to save the changes
-* Press Ctrl+X to exit the nano text editor
+* Press `Ctrl+O`, then press Enter to save the changes
+* Press `Ctrl+X` to exit the nano text editor
 * Execute the following command to restart the Pi and start the PGSparkLite server;
 
 ```
