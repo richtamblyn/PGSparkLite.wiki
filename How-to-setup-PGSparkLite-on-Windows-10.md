@@ -38,10 +38,18 @@ Finished processing dependencies for PyBluez==0.30
 cd %USERPROFILE%
 git clone https://github.com/richtamblyn/PGSparkLite
 cd PGSparkLite
-pip3 install -r requirements.txt
+pip install -r requirements.txt
 ```
 
 * The Pip package manager will now install the required libraries, this may take a minute.
+
+## Install Eventlet (Optional)
+
+There can be a noticeable lag between changes made on the amp and updates to the web interface. This can be reduced by installing [Eventlet](https://eventlet.net) to handle the socket communications. NOTE: Do not install Eventlet if you plan to debug the codebase in the future.
+
+```
+pip install eventlet
+```
 
 # Running PGSparkLite
 
