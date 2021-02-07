@@ -100,8 +100,6 @@ sudo reboot
 * Click the 'Connect' button to establish communication to your amp
 * If connection is successful the controls page should now be shown
 
-![PGSparkLite - Controls Page](https://richtamblyn.co.uk/wp-content/uploads/2021/01/PGSparkLite_Interface.png)
-
 ## Next Steps
 * For a more resilient setup you could look to install Supervisor to run and manage the service from boot
 * To remove the need to specify the web port, look at installing nginx to reverse proxy the service to a common port.
