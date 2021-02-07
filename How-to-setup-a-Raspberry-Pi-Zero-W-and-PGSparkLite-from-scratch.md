@@ -97,9 +97,6 @@ sudo reboot
 * Turn on your Positive Grid Spark 40 amp
 * Open a web browser on a networked PC and enter `http://raspberrypi.local:5000` into the address bar
 * The PGSparkLite home page should now load
-
-![PGSparkLite - Home Page](https://richtamblyn.co.uk/wp-content/uploads/2021/01/PGSparkLite_FrontPage.png)
-
 * Click the 'Connect' button to establish communication to your amp
 * If connection is successful the controls page should now be shown
 
