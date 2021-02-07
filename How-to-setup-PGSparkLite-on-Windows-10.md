@@ -64,10 +64,6 @@ pip install eventlet
 * Open a web browser on your PC and enter `http://127.0.0.1:5000` into the address bar
 * The PGSparkLite home page should now load
 
-![PGSparkLite - Home Page](https://richtamblyn.co.uk/wp-content/uploads/2021/01/PGSparkLite_FrontPage.png)
-
 * Windows may require you to pair with the device, do this before continuing.
 * Click the 'Connect' button to establish communication to your amp
 * If connection is successful the controls page should now be shown
-
-![PGSparkLite - Controls Page](https://richtamblyn.co.uk/wp-content/uploads/2021/01/PGSparkLite_Interface.png)
