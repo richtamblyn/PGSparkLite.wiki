@@ -73,20 +73,13 @@ sudo pip3 install -r requirements.txt
 ``` 
 sudo chmod +x pgsparklite.sh
 ```
-* Enter the following command, it will open the rc.local startup script in the nano text editor;
+* Enter the following command to copy the PGSparkLite service to the system directory;
 
 ```
-sudo nano /etc/rc.local
+sudo cp pgsparklite.service /etc/systemd/system/pgsparklite.service
+sudo systemctl enable pgsparklite.service
 ```
 
-* Paste the following text into the editor above the exit 0 statement
-
-```
-/home/pi/PGSparkLite/pgsparklite.sh &
-```
-
-* Press `Ctrl+O`, then press Enter to save the changes
-* Press `Ctrl+X` to exit the nano text editor
 * Execute the following command to restart the Pi and start the PGSparkLite server;
 
 ```
