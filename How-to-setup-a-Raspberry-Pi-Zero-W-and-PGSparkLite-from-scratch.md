@@ -94,5 +94,4 @@ sudo reboot
 * If connection is successful the controls page should now be shown
 
 ## Next Steps
-* For a more resilient setup you could look to install Supervisor to run and manage the service from boot
-* To remove the need to specify the web port, look at installing nginx to reverse proxy the service to a common port.
+* To remove the need to specify the web port (default is 5000), look at installing nginx to reverse proxy the service to a common port.
