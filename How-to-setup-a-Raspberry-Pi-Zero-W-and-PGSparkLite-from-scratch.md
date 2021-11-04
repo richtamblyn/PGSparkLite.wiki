@@ -9,8 +9,8 @@
 * Download and install Raspberry Pi Imager software (https://www.raspberrypi.org/software/)
 * Burn the latest image of Raspberry Pi OS Lite to the micro SD card
 * Before inserting microSD card into the Pi:
-    - Follow the instructions in method 3 here to enable SSH - https://www.raspberrypi.org/documentation/remote-access/ssh/
-    - Follow the instructions here to configure WiFi on the Pi - https://www.raspberrypi.org/documentation/configuration/wireless/headless.md
+    - For headless setup, SSH should be enabled by placing a file named ssh, without any extension, onto the boot partition of the SD Card.
+    - Follow the instructions here to configure WiFi on the Pi - https://www.raspberrypi.com/documentation/computers/configuration.html#setting-up-a-headless-raspberry-pi
 
 ## Connect to the Pi
 * Insert the microSD card and power up the Pi
