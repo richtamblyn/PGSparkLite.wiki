@@ -64,7 +64,7 @@ git clone https://github.com/richtamblyn/PGSparkLite.git
 * Install the application dependencies by executing the following commands;
 ```
 cd PGSparkLite
-sudo pip3 install -r requirements.txt
+sudo pip3 install -r requirements.txt --break-system-packages
 ```
 
 ### Setup the PGSparkLite service
